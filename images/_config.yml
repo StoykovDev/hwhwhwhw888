@@ -1,0 +1,4 @@
+# _config.yml
+title: SondiBG
+description: “…”        # optional
+permalink: /:title/      # strip “.html” and add trailing slash
